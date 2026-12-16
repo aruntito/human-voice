@@ -2,7 +2,7 @@
 
 Write messages, posts and documents in a real person's voice instead of generic AI style. Use for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Covers Start from their real material; Answer the actual point first.** Specific beats impressive. One; Match length and energy.** A short message gets a short reply. A; Use plain words and contractions.** Short sentences where they fit.. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/human-voice
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -59,7 +57,7 @@ Use human-voice when for writing in the user's name once the brief, audience and
 
 **Who:** Anyone doing this work with an AI agent, especially when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -80,29 +78,24 @@ Read it top to bottom. Each box in human voice must leave evidence the next box 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are for writing in the user's name once the brief, audience and facts are known, especially messages and social posts, and when output sounds templated, corporate, over-polished or identical across recipients. If the request is vague with no audience or facts, brief first. A careful run:
 
-1. **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them.
-2. **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth.
-3. **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used.
-4. **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional.
-5. **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone.
-6. **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan.
+1. **Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them.. Evidence noted before moving on.
+2. **Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth.. Evidence noted before moving on.
+3. **Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used.. Evidence noted before moving on.
+4. **Use plain words and contractions.** Short sentences where they fit. Cut every sentence that exists only to sound professional.. Evidence noted before moving on.
+5. **Vary the structure.** Read drafts side by side when writing to several people; near-identical lines read as mass outreach even when each looks fine alone.. Evidence noted before moving on.
+6. **End with something real:** a genuine question, a clear next step, or a clean stop. Never a motivational slogan.. Evidence noted before moving on.
 
-The output is the human voice result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the human-voice result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Corporate filler, generic praise and motivational endings.
-- The same opening, structure and phrases repeated to every person.
-- Over-long, over-formal text where a short human message belongs.
-- Invented facts, achievements or feelings added to fill space.
-- Sounding more senior, more junior, more salesy or more desperate than the person really is.
-- Never invent achievements, numbers, history or relationships. If a fact is not established, leave it out or ask.
-- Protect the person's identity: accurate title, accurate scale, no downgrading, no inflating.
-- Emoji and exclamation are seasoning, not structure. Default off; use rarely and only where that person naturally would.
-- Show the exact draft for approval before anything is sent or published in their name. Store every correction they make as a voice rule for next time.
-- When editing their writing, preserve their voice and fix only what is wrong. Do not rewrite a person into an AI.
+- Ignoring this rule: never invent achievements, numbers, history or relationships. If a fact is not established, leave it out or ask.
+- Ignoring this rule: protect the person's identity: accurate title, accurate scale, no downgrading, no inflating.
+- Ignoring this rule: emoji and exclamation are seasoning, not structure. Default off; use rarely and only where that person naturally would.
+- Ignoring this rule: show the exact draft for approval before anything is sent or published in their name. Store every correction they make as a voice rule for next time.
+- Ignoring this rule: when editing their writing, preserve their voice and fix only what is wrong. Do not rewrite a person into an AI.
 
 ## Finish checklist
 
@@ -120,13 +113,13 @@ The output is the human voice result plus its evidence trail: checked, changed, 
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 815 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 814 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for human voice: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -151,9 +144,9 @@ You get at the end: the human voice work finished, proof it was checked live, op
 
 ## Common mistakes
 
-- Corporate filler, generic praise and motivational endings.
-- The same opening, structure and phrases repeated to every person.
-- Over-long, over-formal text where a short human message belongs.
+- Rushing past step 1 (**Start from their real material:** their own past writing, decisions, facts and way of speaking. Their words outrank any style an AI invents for them.) because the output already looks finished.
+- Rushing past step 2 (**Answer the actual point first.** Specific beats impressive. One real detail from the other person's message, work or situation is worth a paragraph of general warmth.) because the output already looks finished.
+- Rushing past step 3 (**Match length and energy.** A short message gets a short reply. A detailed one can carry more. Match the language they used.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -171,10 +164,6 @@ Stop before the damage spreads. For human-voice, first protect what cannot be re
 
 Pair human-voice with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
